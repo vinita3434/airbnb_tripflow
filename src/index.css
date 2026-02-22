@@ -1,0 +1,34 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --airbnb-primary: #ff5a5f;
+  --airbnb-primary-hover: #e31c5f;
+  --airbnb-black: #222222;
+  --airbnb-gray: #484848;
+  --airbnb-gray-light: #717171;
+  --airbnb-gray-lighter: #ebebeb;
+  --airbnb-bg: #ffffff;
+  --airbnb-bg-subtle: #f7f7f7;
+}
+
+body {
+  @apply font-sans text-airbnbBlack antialiased;
+  background: var(--airbnb-bg);
+}
+
+@layer components {
+  .btn-primary {
+    @apply inline-flex items-center justify-center rounded-full bg-[#FF5A5F] px-6 py-3 font-semibold text-white transition hover:bg-[#E31C5F] active:scale-[0.98];
+  }
+  .btn-secondary {
+    @apply inline-flex items-center justify-center rounded-full border-2 border-airbnbBlack px-6 py-3 font-semibold text-airbnbBlack transition hover:bg-airbnbGrayLightest active:scale-[0.98];
+  }
+  .card {
+    @apply rounded-xl border border-airbnbGrayLighter bg-white shadow-airbnb transition hover:shadow-airbnbHover;
+  }
+  .card-subtle {
+    @apply rounded-xl bg-airbnbGrayLightest border border-transparent;
+  }
+}
